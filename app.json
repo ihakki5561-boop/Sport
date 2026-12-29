@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Spor Takip",
+    "slug": "spor-takip-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.ihakki.sportakip"
+    }
+  }
+}
